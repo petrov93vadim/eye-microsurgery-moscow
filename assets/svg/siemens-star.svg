@@ -1,0 +1,34 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 400 400" width="400" height="400" role="img" aria-labelledby="star-t star-d">
+  <title id="star-t">Тест на астигматизм: лучистая фигура</title>
+  <desc id="star-d">Астигматический циферблат: 12 групп по три параллельные тёмные линии одинаковой толщины, расходящиеся от центра, с часовыми отметками от 1 до 12 и точкой фиксации в центре. Если часть линий кажется темнее или чётче остальных, это повод проверить зрение у офтальмолога.</desc>
+  <rect width="400" height="400" fill="#FFFFFF"/>
+  <g fill="none" stroke="#0F172A" stroke-width="2.5">
+    <path d="M193 50V164M200 50V164M207 50V164"/>
+    <path d="M193 50V164M200 50V164M207 50V164" transform="rotate(30 200 200)"/>
+    <path d="M193 50V164M200 50V164M207 50V164" transform="rotate(60 200 200)"/>
+    <path d="M193 50V164M200 50V164M207 50V164" transform="rotate(90 200 200)"/>
+    <path d="M193 50V164M200 50V164M207 50V164" transform="rotate(120 200 200)"/>
+    <path d="M193 50V164M200 50V164M207 50V164" transform="rotate(150 200 200)"/>
+    <path d="M193 50V164M200 50V164M207 50V164" transform="rotate(180 200 200)"/>
+    <path d="M193 50V164M200 50V164M207 50V164" transform="rotate(210 200 200)"/>
+    <path d="M193 50V164M200 50V164M207 50V164" transform="rotate(240 200 200)"/>
+    <path d="M193 50V164M200 50V164M207 50V164" transform="rotate(270 200 200)"/>
+    <path d="M193 50V164M200 50V164M207 50V164" transform="rotate(300 200 200)"/>
+    <path d="M193 50V164M200 50V164M207 50V164" transform="rotate(330 200 200)"/>
+  </g>
+  <circle cx="200" cy="200" r="4" fill="#0F172A"/>
+  <g font-family="Segoe UI, Arial, sans-serif" font-size="15" fill="#475569" text-anchor="middle">
+    <text x="200" y="30">12</text>
+    <text x="287.5" y="53.4">1</text>
+    <text x="351.6" y="117.5">2</text>
+    <text x="375" y="205">3</text>
+    <text x="351.6" y="292.5">4</text>
+    <text x="287.5" y="356.6">5</text>
+    <text x="200" y="380">6</text>
+    <text x="112.5" y="356.6">7</text>
+    <text x="48.4" y="292.5">8</text>
+    <text x="25" y="205">9</text>
+    <text x="48.4" y="117.5">10</text>
+    <text x="112.5" y="53.4">11</text>
+  </g>
+</svg>

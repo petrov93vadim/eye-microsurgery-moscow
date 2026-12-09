@@ -1,0 +1,63 @@
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Страница не найдена — Московский центр микрохирургии глаза</title>
+  <meta name="robots" content="noindex">
+  <meta name="theme-color" content="#F8FAFC">
+  <link rel="icon" type="image/svg+xml" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 64 64'%3E%3Crect width='64' height='64' rx='14' fill='%230284C7'/%3E%3Ccircle cx='32' cy='32' r='17' fill='%23fff'/%3E%3Ccircle cx='32' cy='32' r='7' fill='%230F172A'/%3E%3Ccircle cx='35' cy='29' r='2' fill='%23fff'/%3E%3Cpath d='M17 40a17 17 0 0 0 20 8' stroke='%230D9488' stroke-width='4' fill='none' stroke-linecap='round'/%3E%3C/svg%3E">
+  <style>
+    :root { --bg:#F8FAFC; --surface:#fff; --text:#0F172A; --muted:#475569; --accent:#0284C7; --accent-ink:#0369A1; --on-accent:#fff; --line:#E2E8F0; --tint:#E0F2FE; color-scheme: light; }
+    [data-theme="comfort"] { --bg:#141820; --surface:#1C222C; --text:#ECE4D6; --muted:#BDB3A2; --accent:#E0A86A; --accent-ink:#F0BD85; --on-accent:#1A1510; --line:#2B323E; --tint:#2F2A22; color-scheme: dark; }
+    * { box-sizing: border-box; }
+    body { margin:0; min-height:100vh; display:grid; place-items:center; padding:24px; background:var(--bg); color:var(--text);
+      font-family:"Segoe UI Variable Display","Segoe UI",-apple-system,BlinkMacSystemFont,Roboto,"Helvetica Neue",Arial,sans-serif; line-height:1.6; }
+    main { width:100%; max-width:640px; text-align:center; }
+    .mark { width:96px; height:96px; margin:0 auto 28px; }
+    .code { font-size:clamp(4rem, 3rem + 8vw, 8rem); font-weight:800; letter-spacing:-.05em; line-height:1; margin:0;
+      background:linear-gradient(100deg, var(--text), var(--accent-ink)); -webkit-background-clip:text; background-clip:text; color:transparent; }
+    h1 { font-size:clamp(1.5rem, 1.2rem + 1.5vw, 2.25rem); letter-spacing:-.02em; line-height:1.15; margin:16px 0 12px; }
+    p { color:var(--muted); margin:0 0 28px; font-size:1.0625rem; }
+    .actions { display:flex; flex-wrap:wrap; gap:12px; justify-content:center; }
+    .btn { display:inline-flex; align-items:center; justify-content:center; min-height:52px; padding:12px 26px; border-radius:999px; font-weight:600; text-decoration:none; border:1.5px solid var(--line); color:var(--text); background:var(--surface); }
+    .btn--primary { background:var(--accent); border-color:var(--accent); color:var(--on-accent); }
+    .btn:focus-visible { outline:3px solid var(--accent); outline-offset:3px; }
+    .disclaimer { margin-top:40px; padding:12px 16px; border-radius:10px; background:var(--text); color:var(--bg); font-size:.8125rem; font-weight:700; letter-spacing:.06em; text-transform:uppercase; }
+  </style>
+  <script>
+    try { if (localStorage.getItem("ec_theme") === "comfort") { document.documentElement.setAttribute("data-theme", "comfort"); } } catch (e) {}
+  </script>
+</head>
+<body>
+  <main>
+    <svg class="mark" viewBox="0 0 64 64" role="img" aria-label="Логотип центра микрохирургии глаза" xmlns="http://www.w3.org/2000/svg">
+      <rect width="64" height="64" rx="14" fill="#0284C7"/>
+      <circle cx="32" cy="32" r="17" fill="#fff"/>
+      <circle cx="32" cy="32" r="7" fill="#0F172A"/>
+      <circle cx="35" cy="29" r="2" fill="#fff"/>
+      <path d="M17 40a17 17 0 0 0 20 8" stroke="#0D9488" stroke-width="4" fill="none" stroke-linecap="round"/>
+    </svg>
+    <p class="code" aria-hidden="true">404</p>
+    <h1>Страница не найдена — но мир всё ещё можно увидеть заново</h1>
+    <p>Возможно, ссылка устарела или в адресе опечатка. Вернитесь на главную: там методы лазерной коррекции зрения, цены и онлайн-запись.</p>
+    <div class="actions">
+      <a class="btn btn--primary" id="home-link" href="./index.html">На главную</a>
+      <a class="btn" href="tel:+74951204567">+7 (495) 120-45-67</a>
+    </div>
+    <p class="disclaimer">Имеются противопоказания. Необходима консультация специалиста</p>
+  </main>
+  <script>
+    /* GitHub Pages отдаёт 404.html для любых вложенных путей (/repo/a/b) — вычисляем корень репозитория. */
+    (function () {
+      var link = document.getElementById("home-link");
+      var loc = window.location;
+      if (/\.github\.io$/i.test(loc.hostname)) {
+        var first = loc.pathname.split("/").filter(Boolean)[0];
+        var isUserSite = loc.hostname.split(".")[0].toLowerCase() === (first || "").toLowerCase();
+        link.setAttribute("href", first && !isUserSite && first !== "404.html" ? "/" + first + "/" : "/");
+      }
+    })();
+  </script>
+</body>
+</html>

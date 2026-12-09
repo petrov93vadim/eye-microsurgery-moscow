@@ -1,0 +1,109 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<svg role="img" viewBox="0 0 800 500" width="800" height="500" aria-labelledby="map-title map-desc" xmlns="http://www.w3.org/2000/svg"><style>
+  .map-bg{fill:#EEF3F8}.map-blocks rect{fill:#E2E8F0}
+  .map-streets path{fill:none;stroke:#fff;stroke-width:16;stroke-linecap:round}.map-streets circle{fill:#fff}
+  .map-labels text{fill:#64748B;font:600 12px 'Segoe UI',Arial,sans-serif;text-anchor:middle}.map-labels__square{font-size:11px}
+  .map-rail path{fill:none;stroke:#64748B;stroke-width:4;opacity:.55}.map-rail .map-rail__ties{stroke-width:10;stroke-dasharray:2 8;opacity:.4}
+  .map-metro path{fill:none;stroke-width:6;stroke-linecap:round;opacity:.85}.map-metro__ring{stroke:#8D5B2D}.map-metro__green{stroke:#2DA44E}
+  .map-metro__st{stroke:#EEF3F8;stroke-width:3}.map-metro__st--ring{fill:#8D5B2D}.map-metro__st--green{fill:#2DA44E}
+  .map-metro__m{fill:#fff;font:800 11px 'Segoe UI',Arial,sans-serif;text-anchor:middle}
+  .map-callout{fill:#0F172A;font:700 13px 'Segoe UI',Arial,sans-serif}
+  .map-station{fill:#fff;stroke:#64748B;stroke-width:1.5}.map-station__text{fill:#0F172A;font:700 12px 'Segoe UI',Arial,sans-serif;text-anchor:middle}
+  .map-mcd--1{fill:#E8A21A}.map-mcd--4{fill:#3A9AD9}.map-mcd__text{fill:#fff;font:800 11px 'Segoe UI',Arial,sans-serif;text-anchor:middle}
+  .map-parking{fill:#2563EB}.map-parking__text{fill:#fff;font:800 16px 'Segoe UI',Arial,sans-serif;text-anchor:middle}
+  .map-clinic{fill:#0284C7}.map-clinic__dot{fill:#fff}.map-clinic__pulse{fill:#0284C7;opacity:.18}
+  .map-clinic__card{fill:#0F172A}.map-clinic__label{fill:#F8FAFC;font:700 12px 'Segoe UI',Arial,sans-serif;text-anchor:middle}
+  .route path{fill:none;stroke-width:6;stroke-linecap:round;stroke-linejoin:round}
+  .route--walk path{stroke:#0D9488;stroke-dasharray:2 9}.route--mcd path{stroke:#E8A21A;stroke-dasharray:10 7;opacity:.7}.route--car path{stroke:#0284C7;opacity:.5}
+  .route-label rect{fill:#0F172A}.route-label text{fill:#F8FAFC;font:700 12px 'Segoe UI',Arial,sans-serif;text-anchor:middle}
+  .route-label[data-route-label="car"],.route-label[data-route-label="mcd"]{display:none}
+  .map-compass circle{fill:#fff;stroke:#CBD5E1}.map-compass path{fill:#0F172A}
+  .map-compass text,.map-scale text{fill:#64748B;font:700 11px 'Segoe UI',Arial,sans-serif;text-anchor:middle}.map-scale path{stroke:#64748B;stroke-width:2;fill:none}
+</style>
+              <title id="map-title">Схема проезда к Московскому центру микрохирургии глаза</title>
+              <desc id="map-desc">Клиника на ул. Бутырский Вал, д. 5 — 250 метров, 3 минуты пешком от станции метро «Белорусская» Кольцевой линии и Белорусского вокзала с линиями МЦД-1 и МЦД-4. Подземный паркинг с въездом с ул. Бутырский Вал.</desc>
+              <rect class="map-bg" width="800" height="500"/>
+              <!-- кварталы -->
+              <g class="map-blocks">
+                <rect x="410" y="40" width="150" height="120" rx="10"/>
+                <rect x="590" y="70" width="190" height="80" rx="10"/>
+                <rect x="440" y="250" width="130" height="50" rx="10"/>
+                <rect x="610" y="220" width="170" height="100" rx="10"/>
+                <rect x="40" y="70" width="110" height="140" rx="10"/>
+                <rect x="210" y="60" width="90" height="140" rx="10"/>
+                <rect x="440" y="380" width="120" height="100" rx="10"/>
+                <rect x="610" y="380" width="170" height="100" rx="10"/>
+                <rect x="40" y="380" width="160" height="90" rx="10"/>
+              </g>
+              <!-- железная дорога -->
+              <g class="map-rail">
+                <path d="M0 255 L170 288 L262 300"/>
+                <path class="map-rail__ties" d="M0 255 L170 288 L262 300"/>
+              </g>
+              <!-- улицы -->
+              <g class="map-streets">
+                <path d="M360 300 L185 30"/>
+                <path d="M360 300 L640 500"/>
+                <path d="M360 300 L800 115"/>
+                <path d="M392 322 L800 360"/>
+                <path d="M360 300 L300 500"/>
+                <circle cx="360" cy="300" r="26"/>
+              </g>
+              <g class="map-labels">
+                <text x="228" y="150" transform="rotate(57 228 150)">Ленинградский пр-т</text>
+                <text x="600" y="186" transform="rotate(-22.8 600 186)">ул. Бутырский Вал</text>
+                <text x="600" y="355" transform="rotate(5.3 600 355)">Лесная ул.</text>
+                <text x="470" y="398" transform="rotate(35.5 470 398)">1-я Тверская-Ямская</text>
+                <text x="282" y="458" transform="rotate(-76 282 458)">Грузинский Вал</text>
+                <text x="332" y="352" class="map-labels__square">пл. Тверская Застава</text>
+              </g>
+              <!-- линии метро -->
+              <g class="map-metro">
+                <path class="map-metro__ring" d="M40 500 Q330 200 780 330"/>
+                <path class="map-metro__green" d="M150 20 L590 596"/>
+              </g>
+              <!-- маршруты -->
+              <g class="route route--car" data-route="car">
+                <path d="M196 47 L346 280 Q356 298 376 292 L536 226 L560 262"/>
+              </g>
+              <g class="route route--mcd" data-route="mcd">
+                <path d="M262 300 L332 304 L386 292 L422 278 L526 234"/>
+              </g>
+              <g class="route route--walk" data-route="walk">
+                <path d="M386 292 L422 278 L526 234"/>
+              </g>
+              <!-- вокзал -->
+              <g class="hotspot" data-hotspot="vokzal" aria-label="Белорусский вокзал: МЦД-1 и МЦД-4">
+                <rect class="map-station" x="200" y="282" width="78" height="34" rx="8"/>
+                <text class="map-station__text" x="239" y="304">Вокзал</text>
+                <rect class="map-mcd map-mcd--1" x="196" y="250" width="34" height="22" rx="11"/><text class="map-mcd__text" x="213" y="265">Д1</text>
+                <rect class="map-mcd map-mcd--4" x="236" y="250" width="34" height="22" rx="11"/><text class="map-mcd__text" x="253" y="265">Д4</text>
+              </g>
+              <!-- метро -->
+              <g class="hotspot" data-hotspot="metro" aria-label="Станция метро Белорусская">
+                <circle class="map-metro__st map-metro__st--ring" cx="370" cy="308" r="11"/>
+                <circle class="map-metro__st map-metro__st--green" cx="388" cy="292" r="9"/>
+                <text class="map-metro__m" x="370" y="312.5">М</text>
+                <text class="map-callout" x="402" y="325">м. Белорусская</text>
+              </g>
+              <!-- паркинг -->
+              <g class="hotspot" data-hotspot="parking" aria-label="Подземный паркинг клиники">
+                <rect class="map-parking" x="548" y="256" width="28" height="28" rx="6"/>
+                <text class="map-parking__text" x="562" y="276">P</text>
+              </g>
+              <!-- клиника -->
+              <g class="hotspot hotspot--clinic" data-hotspot="clinic" aria-label="Центр микрохирургии глаза, ул. Бутырский Вал, 5">
+                <circle class="map-clinic__pulse" cx="528" cy="232" r="22"/>
+                <path class="map-clinic" d="M528 236 c-10-12-16-20-16-28 a16 16 0 0 1 32 0 c0 8-6 16-16 28z" transform="translate(0 -6)"/>
+                <circle class="map-clinic__dot" cx="528" cy="202" r="6"/>
+                <rect class="map-clinic__card" x="470" y="160" width="160" height="24" rx="12" transform="translate(-6 -10)"/>
+                <text class="map-clinic__label" x="544" y="167">Бутырский Вал, 5</text>
+              </g>
+              <!-- подписи маршрутов -->
+              <g class="route-label" data-route-label="walk"><rect x="414" y="236" width="112" height="24" rx="12"/><text x="470" y="252.5">3 мин · 250 м</text></g>
+              <g class="route-label" data-route-label="mcd"><rect x="268" y="318" width="118" height="24" rx="12"/><text x="327" y="334.5">4 мин · 300 м</text></g>
+              <g class="route-label" data-route-label="car"><rect x="226" y="166" width="132" height="24" rx="12"/><text x="292" y="182.5">въезд в паркинг</text></g>
+              <!-- компас и масштаб -->
+              <g class="map-compass" transform="translate(748 44)"><circle r="18"/><path d="M0 -12 L5 4 L0 1 L-5 4z"/><text y="-22">С</text></g>
+              <g class="map-scale" transform="translate(590 40)"><path d="M0 0 H80 M0 -5 V5 M80 -5 V5"/><text x="40" y="-9">100 м</text></g>
+            </svg>

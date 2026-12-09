@@ -1,0 +1,45 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 480 300" width="480" height="300" role="img" aria-labelledby="prk-t prk-d">
+  <title id="prk-t">ФРК: схема роговицы в разрезе</title>
+  <desc id="prk-d">Поперечный срез роговицы: в центральной зоне эпителий удалён (пунктир — его прежняя граница), он восстановится за 3–5 дней. На поверхности стромы выделена неглубокая зона абляции. Без лоскута и разреза — метод подходит при тонкой роговице. Схема, не в масштабе.</desc>
+  <defs>
+    <clipPath id="prk-cc"><path d="M40 236Q240 16 440 236L392 258Q240 100 88 258Z"/></clipPath>
+    <mask id="prk-m" maskUnits="userSpaceOnUse" x="0" y="0" width="480" height="300">
+      <rect width="480" height="300" fill="#FFFFFF"/>
+      <path d="M170 139.5Q240 112.5 310 139.5" fill="none" stroke="#000000" stroke-width="16"/>
+    </mask>
+  </defs>
+  <g mask="url(#prk-m)">
+    <g clip-path="url(#prk-cc)">
+      <path d="M40 236Q240 16 440 236L392 258Q240 100 88 258Z" fill="#F0F9FF"/>
+      <g fill="none" stroke="#DBEAFE" stroke-width="1">
+        <path d="M40 236Q240 16 440 236" transform="translate(0 18)"/>
+        <path d="M40 236Q240 16 440 236" transform="translate(0 34)"/>
+      </g>
+      <path d="M40 236Q240 16 440 236" fill="none" stroke="#BAE6FD" stroke-width="16"/>
+      <path d="M88 258Q240 100 392 258" fill="none" stroke="#0369A1" stroke-width="4"/>
+    </g>
+    <path d="M40 236Q240 16 440 236L392 258Q240 100 88 258Z" fill="none" stroke="#0284C7" stroke-width="1.5" stroke-linejoin="round"/>
+  </g>
+  <path d="M170 147.5Q240 120.5 310 147.5" fill="none" stroke="#7DD3FC" stroke-width="1"/>
+  <path d="M185 142.3Q240 125.7 295 142.3Q240 139.7 185 142.3Z" fill="#DDD6FE" stroke="#7C3AED" stroke-width="1.5"/>
+  <path d="M170 139.5Q240 112.5 310 139.5" fill="none" stroke="#0284C7" stroke-width="1.25" stroke-dasharray="4 3"/>
+  <g fill="none" stroke="#94A3B8" stroke-width="1">
+    <path d="M240 66L240 126M326 102L280 140M88 138L116 171.5M410 172L355 193M374 273L345 215"/>
+  </g>
+  <g fill="#0369A1">
+    <circle cx="240" cy="126" r="2.2"/><circle cx="116" cy="171.5" r="2.2"/><circle cx="355" cy="193" r="2.2"/><circle cx="345" cy="215" r="2.2"/>
+  </g>
+  <circle cx="280" cy="140" r="2.2" fill="#7C3AED"/>
+  <g font-family="Segoe UI, Arial, sans-serif" font-size="13" fill="#0F172A">
+    <text x="240" y="40" text-anchor="middle">Эпителий удалён —</text>
+    <text x="240" y="57" text-anchor="middle">восстановится за 3–5 дней</text>
+    <text x="330" y="98" fill="#6D28D9" font-weight="600">Поверхностная</text>
+    <text x="330" y="114" fill="#6D28D9" font-weight="600">абляция</text>
+    <text x="24" y="141">Эпителий</text>
+    <text x="414" y="176">Строма</text>
+    <text x="376" y="285">Эндотелий</text>
+    <text x="240" y="224" text-anchor="middle" fill="#0F766E" font-weight="600">Без лоскута и разреза —</text>
+    <text x="240" y="241" text-anchor="middle" fill="#0F766E" font-weight="600">подходит при тонкой роговице</text>
+    <text x="24" y="288" font-size="11" fill="#94A3B8">Схема, не в масштабе</text>
+  </g>
+</svg>
