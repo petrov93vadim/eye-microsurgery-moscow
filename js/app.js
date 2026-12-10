@@ -126,7 +126,7 @@
     }, { passive: true });
   });
 
-  // Секция-«экран», к которой относится элемент (#quiz → #methods, #geo → #process и т. д.)
+  // Секция-«экран», к которой относится элемент (#quiz → #methods, #geo → #route и т. д.)
   function screenOf(el) {
     return (el.closest && (el.closest(".screen") || el.closest("section, footer"))) || el;
   }

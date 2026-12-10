@@ -1,5 +1,5 @@
 /*!
- * calculators.js — тарифы (вычет 13% / рассрочка 0%) и калькулятор окупаемости.
+ * calculators.js — тарифы (вычет 13% / рассрочка без переплат) и калькулятор окупаемости.
  * Единый источник цен: EC.PRICES. Вычет — социальный, код услуги 01 (лимит 150 000 ₽).
  */
 (function (EC, win, doc) {
@@ -41,26 +41,35 @@
         var method = card.getAttribute("data-method");
         var price = EC.PRICES[method];
         var refund = EC.taxRefund(price);
+        var net = price - refund;
+        var activePrice = withTax ? net : price;
         var main = card.querySelector("[data-price-main]");
         var sub = card.querySelector("[data-price-sub]");
         var note = card.querySelector("[data-price-note]");
         var mainText, subText, noteText = "";
 
         if (withInst) {
-          mainText = EC.rub(EC.monthly(price)) + "/мес.";
-          subText = "Рассрочка 0% на 12 мес. · полная стоимость операции на глаза — " + EC.rub(price);
+          mainText = EC.rub(EC.monthly(activePrice)) + "/мес.";
+          subText = withTax
+            ? "Рассрочка без переплат на 12 мес. · полная стоимость операции на глаза — " + EC.rub(price) + " (" + EC.rub(net) + " с вычетом)"
+            : "Рассрочка без переплат на 12 мес. · полная стоимость операции на глаза — " + EC.rub(price);
         } else {
-          mainText = EC.rub(price);
+          mainText = EC.rub(activePrice);
           subText = "Цена за полную стоимость операции на глаза";
         }
         if (withTax) {
-          noteText = "Вернёте до " + EC.rub(refund) + " вычетом 13% НДФЛ — итого с учётом вычета " + EC.rub(price - refund);
+          noteText = "Итого после вычета 13%";
         }
 
+        clearTimeout(main._animTimer);
         if (animate && main.textContent !== mainText) {
           main.classList.add("is-updating");
-          setTimeout(function () { main.textContent = mainText; main.classList.remove("is-updating"); }, 160);
+          main._animTimer = setTimeout(function () {
+            main.textContent = mainText;
+            main.classList.remove("is-updating");
+          }, 160);
         } else {
+          main.classList.remove("is-updating");
           main.textContent = mainText;
         }
         sub.textContent = subText;

@@ -125,7 +125,7 @@
       list.appendChild(li);
     });
     doc.getElementById("quiz-price").textContent = EC.rub(price);
-    doc.getElementById("quiz-monthly").textContent = "или " + EC.rub(EC.monthly(price)) + "/мес. в рассрочку 0% · вычет до " + EC.rub(EC.taxRefund(price));
+    doc.getElementById("quiz-monthly").textContent = "или " + EC.rub(EC.monthly(price)) + "/мес. в рассрочку без переплат · вычет до " + EC.rub(EC.taxRefund(price));
     doc.getElementById("quiz-alt").textContent = r.alt
       ? "Альтернатива: " + EC.METHOD_NAMES[r.alt] + " — " + EC.rub(EC.PRICES[r.alt]) + ". Хирург сравнит оба варианта на диагностике."
       : "Хирург подтвердит метод по данным кератотопографии и пахиметрии.";
